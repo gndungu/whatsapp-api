@@ -1,0 +1,33 @@
+2025/12/28-12:30:51.108 4248 Reusing MANIFEST /usr/local/projects/whatsapp-api/sessions/session-256782756282/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/28-12:30:51.109 4248 Recovering log #3
+2025/12/28-12:30:51.194 4248 Reusing old log /usr/local/projects/whatsapp-api/sessions/session-256782756282/Default/Local Storage/leveldb/000003.log 
+2025/12/28-16:50:18.185 4739 Level-0 table #5: started
+2025/12/28-16:50:18.361 4739 Level-0 table #5: 21674 bytes OK
+2025/12/28-16:50:18.435 4739 Delete type=0 #3
+2025/12/28-18:01:22.854 4e17 Level-0 table #7: started
+2025/12/28-18:01:22.870 4e17 Level-0 table #7: 14473 bytes OK
+2025/12/28-18:01:22.885 4e17 Delete type=0 #4
+2025/12/29-06:58:19.880 5a56 Level-0 table #9: started
+2025/12/29-06:58:20.052 5a56 Level-0 table #9: 15610 bytes OK
+2025/12/29-06:58:20.203 5a56 Delete type=0 #6
+2025/12/29-11:30:03.873 6f3b Level-0 table #11: started
+2025/12/29-11:30:03.890 6f3b Level-0 table #11: 15469 bytes OK
+2025/12/29-11:30:03.899 6f3b Delete type=0 #8
+2025/12/29-17:30:18.352 833f Level-0 table #13: started
+2025/12/29-17:30:18.372 833f Level-0 table #13: 14278 bytes OK
+2025/12/29-17:30:18.386 833f Delete type=0 #10
+2025/12/30-07:06:01.277 981e Level-0 table #15: started
+2025/12/30-07:06:01.289 981e Level-0 table #15: 14075 bytes OK
+2025/12/30-07:06:01.296 981e Delete type=0 #12
+2025/12/30-07:06:01.296 981e Compacting 4@0 + 1@1 files
+2025/12/30-07:06:01.307 981e Generated table #16@0: 31 keys, 5084 bytes
+2025/12/30-07:06:01.307 981e Compacted 4@0 + 1@1 files => 5084 bytes
+2025/12/30-07:06:01.313 981e compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/30-07:06:01.314 981e Delete type=2 #7
+2025/12/30-07:06:01.314 981e Delete type=2 #15
+2025/12/30-07:06:01.314 981e Delete type=2 #9
+2025/12/30-07:06:01.314 981e Delete type=2 #13
+2025/12/30-07:06:01.314 981e Delete type=2 #11
+2025/12/30-22:27:11.459 b013 Level-0 table #18: started
+2025/12/30-22:27:11.671 b013 Level-0 table #18: 14590 bytes OK
+2025/12/30-22:27:11.978 b013 Delete type=0 #14

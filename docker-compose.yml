@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  whatsapp-api:
+    build: .
+    environment:
+      - PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+      - PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+    volumes:
+      - ./sessions:/app/sessions  # For session persistence
+      - ./media:/app/media        # For media files
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    shm_size: '512mb'  # Increase shared memory

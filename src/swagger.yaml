@@ -1,0 +1,136 @@
+openapi: 3.0.3
+info:
+  title: WhatsApp Multi-Number REST API
+  description: REST API for managing multiple WhatsApp numbers using whatsapp-web.js
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:3000/api/whatsapp
+    description: Local server
+
+paths:
+  /init:
+    post:
+      summary: Initialize WhatsApp client (QR)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/InitRequest'
+      responses:
+        '200':
+          description: Client initialized
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/InitResponse'
+
+  /status:
+    post:
+      summary: Get client status
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StatusRequest'
+      responses:
+        '200':
+          description: Status response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StatusResponse'
+
+  /send-text:
+    post:
+      summary: Send text message
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SendTextRequest'
+      responses:
+        '200':
+          description: Message sent
+
+  /send-media:
+    post:
+      summary: Send media message
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SendMediaRequest'
+      responses:
+        '200':
+          description: Media sent
+
+components:
+  schemas:
+    InitRequest:
+      type: object
+      required: [phone]
+      properties:
+        phone:
+          type: string
+          example: "256752444902"
+
+    InitResponse:
+      type: object
+      properties:
+        success:
+          type: boolean
+        phone:
+          type: string
+        status:
+          type: string
+          example: QR
+
+    StatusRequest:
+      type: object
+      required: [phone]
+      properties:
+        phone:
+          type: string
+
+    StatusResponse:
+      type: object
+      properties:
+        phone:
+          type: string
+        status:
+          type: string
+          example: READY
+
+    SendTextRequest:
+      type: object
+      required: [phone, to, message]
+      properties:
+        phone:
+          type: string
+        to:
+          type: string
+        message:
+          type: string
+
+    SendMediaRequest:
+      type: object
+      required: [phone, to, mimetype, filename, base64]
+      properties:
+        phone:
+          type: string
+        to:
+          type: string
+        mimetype:
+          type: string
+          example: image/jpeg
+        filename:
+          type: string
+        caption:
+          type: string
+        base64:
+          type: string
