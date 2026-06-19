@@ -1,2 +1,3 @@
-2025/12/23-05:56:18.795 ee6d Creating DB /usr/local/projects/whatsapp-api/sessions/session/Default/Local Storage/leveldb since it was missing.
-2025/12/23-05:56:18.836 ee6d Reusing MANIFEST /usr/local/projects/whatsapp-api/sessions/session/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/23-15:18:23.107 1018e Reusing MANIFEST /usr/local/projects/whatsapp-api/sessions/session/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/23-15:18:23.108 1018e Recovering log #3
+2025/12/23-15:18:23.119 1018e Reusing old log /usr/local/projects/whatsapp-api/sessions/session/Default/Local Storage/leveldb/000003.log 

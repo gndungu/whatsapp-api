@@ -31,3 +31,6 @@
 2025/12/30-22:27:11.459 b013 Level-0 table #18: started
 2025/12/30-22:27:11.671 b013 Level-0 table #18: 14590 bytes OK
 2025/12/30-22:27:11.978 b013 Delete type=0 #14
+2025/12/31-08:56:33.185 c248 Level-0 table #20: started
+2025/12/31-08:56:33.522 c248 Level-0 table #20: 16601 bytes OK
+2025/12/31-08:56:33.754 c248 Delete type=0 #17
